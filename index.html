@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IA en el Aula | Herramientas de IA para Educadores</title>
+  <link rel="stylesheet" href="root.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="logo">IA &amp; Aula</a>
+      <ul class="nav-links">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#registro">Únete</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">Nueva edición · 2026</span>
+        <h1>Inteligencia Artificial al servicio de la educación</h1>
+        <p class="hero-subtitle">
+          Descubre cómo la IA puede transformar tus clases: personalizar el
+          aprendizaje, optimizar tu tiempo y abrir nuevas formas de evaluar.
+        </p>
+        <div class="hero-actions">
+          <a href="#registro" class="btn btn-primary">Reservar mi lugar</a>
+          <a href="#beneficios" class="btn btn-secondary">Conocer más</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="beneficios">
+      <header class="section-header">
+        <h2>¿Por qué integrar IA en tu enseñanza?</h2>
+        <p>Tres motivos por los que cada vez más docentes adoptan estas herramientas.</p>
+      </header>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>Aprendizaje personalizado</h3>
+          <p>
+            Adapta el ritmo y los materiales a cada estudiante con tutores
+            inteligentes que detectan vacíos y refuerzan conceptos.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>Menos tareas repetitivas</h3>
+          <p>
+            Automatiza la creación de rúbricas, exámenes y retroalimentación
+            para dedicar más tiempo a lo que realmente importa: enseñar.
+          </p>
+        </article>
+        <article class="feature-card">
+          <h3>Pensamiento crítico</h3>
+          <p>
+            Aprovecha la IA como copiloto y enseña a tus estudiantes a usarla
+            con criterio, ética y responsabilidad.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tools" id="herramientas">
+      <header class="section-header">
+        <h2>Herramientas que exploraremos</h2>
+        <p>Una selección práctica para llevar a tu aula desde el primer día.</p>
+      </header>
+      <ul class="tools-list">
+        <li class="tool-item">
+          <strong>Asistentes conversacionales</strong> — generación de
+          actividades, explicaciones alternativas y guías de estudio.
+        </li>
+        <li class="tool-item">
+          <strong>Generadores de contenido visual</strong> — imágenes,
+          diagramas e infografías para reforzar conceptos.
+        </li>
+        <li class="tool-item">
+          <strong>Plataformas adaptativas</strong> — seguimiento del progreso
+          y recomendaciones automáticas para cada estudiante.
+        </li>
+        <li class="tool-item">
+          <strong>Detección y evaluación ética</strong> — buenas prácticas
+          frente al plagio y al uso responsable de la IA.
+        </li>
+      </ul>
+    </section>
+
+    <section class="form-section" id="registro">
+      <header class="section-header">
+        <h2>Reserva tu cupo</h2>
+        <p>Déjanos tus datos y te enviaremos los detalles de la próxima edición.</p>
+      </header>
+
+      <form id="registroForm" class="form" novalidate>
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ej. Ana Pérez"
+            autocomplete="name"
+          />
+          <small class="form-message" id="error-nombre" aria-live="polite"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo institucional</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ana@institucion.edu"
+            autocomplete="email"
+          />
+          <small class="form-message" id="error-email" aria-live="polite"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="telefono">Teléfono</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="0991234567"
+            autocomplete="tel"
+            inputmode="numeric"
+            maxlength="10"
+          />
+          <small class="form-message" id="error-telefono" aria-live="polite"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="fecha">Fecha preferida</label>
+          <input type="date" id="fecha" name="fecha" />
+          <small class="form-message" id="error-fecha" aria-live="polite"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          Quiero participar
+        </button>
+
+        <p class="form-success" id="form-success" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 IA &amp; Aula. Todos los derechos reservados.</p>
+  </footer>
+
+  <button
+    type="button"
+    id="dsToggle"
+    class="ds-toggle"
+    aria-controls="designSystem"
+    aria-expanded="false"
+  >
+    Design System
+  </button>
+
+  <div id="dsOverlay" class="ds-overlay" hidden></div>
+
+  <aside id="designSystem" class="ds-panel" aria-label="Mini design system" hidden>
+    <header class="ds-header">
+      <h2>Mini Design System</h2>
+      <button type="button" id="dsClose" class="ds-close" aria-label="Cerrar panel">&times;</button>
+    </header>
+
+    <section class="ds-section">
+      <h3>Colores</h3>
+      <ul class="ds-colors">
+        <li><span class="ds-swatch" style="background: var(--color-primary)"></span><span>Primary</span><code>#D97757</code></li>
+        <li><span class="ds-swatch" style="background: var(--color-secondary)"></span><span>Secondary</span><code>#6B5B95</code></li>
+        <li><span class="ds-swatch" style="background: var(--color-success)"></span><span>Success</span><code>#2E8B57</code></li>
+        <li><span class="ds-swatch" style="background: var(--color-error)"></span><span>Error</span><code>#B23A3A</code></li>
+        <li><span class="ds-swatch" style="background: var(--color-bg)"></span><span>Background</span><code>#F5F1EB</code></li>
+        <li><span class="ds-swatch" style="background: var(--color-text)"></span><span>Text</span><code>#3D3929</code></li>
+      </ul>
+    </section>
+
+    <section class="ds-section">
+      <h3>Tipografía</h3>
+      <div class="ds-type">
+        <p style="font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 700;">Título H1</p>
+        <p style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700;">Título H2</p>
+        <p style="font-size: 1.15rem; font-weight: 700;">Título H3</p>
+        <p>Texto base — el lobo gris saltó sobre el perro perezoso.</p>
+        <p style="color: var(--color-text-muted); font-size: 0.85rem;">Texto pequeño / muted</p>
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h3>Espaciado</h3>
+      <ul class="ds-spacing">
+        <li><span class="ds-bar" style="width: 0.5rem"></span><code>--space-xs · 0.5rem</code></li>
+        <li><span class="ds-bar" style="width: 0.75rem"></span><code>--space-sm · 0.75rem</code></li>
+        <li><span class="ds-bar" style="width: 1rem"></span><code>--space-md · 1rem</code></li>
+        <li><span class="ds-bar" style="width: 2rem"></span><code>--space-lg · 2rem</code></li>
+        <li><span class="ds-bar" style="width: 3rem"></span><code>--space-xl · 3rem</code></li>
+      </ul>
+    </section>
+
+    <section class="ds-section">
+      <h3>Botones</h3>
+      <div class="ds-buttons">
+        <button type="button" class="btn btn-primary">Primario</button>
+        <button type="button" class="btn btn-secondary">Secundario</button>
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h3>Inputs</h3>
+      <div class="form-group">
+        <label>Normal</label>
+        <input type="text" placeholder="Escribe algo..." />
+      </div>
+      <div class="form-group">
+        <label>Válido</label>
+        <input type="text" class="is-valid" value="Todo correcto" />
+      </div>
+      <div class="form-group">
+        <label>Inválido</label>
+        <input type="text" class="is-invalid" value="Algo está mal" />
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h3>Badges</h3>
+      <div class="ds-buttons">
+        <span class="hero-badge">Nuevo</span>
+      </div>
+    </section>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
